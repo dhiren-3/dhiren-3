@@ -16,3 +16,5 @@ Here are some ideas to get you started:
 -->
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Your%20Name&fontSize=50&fontColor=ffffff)
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;Building+AI+Tools;Game+Dev+Enthusiast)
